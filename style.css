@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff6b81, #ffb142);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    width: 480px;
+    margin: auto;
+    color: white;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#board {
+    width: 480px;
+    height: 480px;
+    display: flex;
+    flex-wrap: wrap;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+}
+
+.square {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    transition: transform 0.2s ease, background 0.3s ease;
+    cursor: pointer;
+}
+
+/* Candy Colors */
+.red { background: radial-gradient(circle, #ff4757, #c0392b); }
+.yellow { background: radial-gradient(circle, #feca57, #f39c12); }
+.green { background: radial-gradient(circle, #2ed573, #27ae60); }
+.blue { background: radial-gradient(circle, #1e90ff, #2980b9); }
+.purple { background: radial-gradient(circle, #a55eea, #8e44ad); }
+.orange { background: radial-gradient(circle, #ff7f50, #e67e22); }
+
+.square:active {
+    transform: scale(0.9);
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: white;
+    cursor: pointer;
+    font-weight: bold;
+}
